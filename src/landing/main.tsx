@@ -84,34 +84,6 @@ function LandingLangSwitcher({ lang }: { lang: string }) {
   );
 }
 
-/** Star on GitHub：视觉复用静态 .github-star-btn（两语言文案固定）；layout 使重排平滑 */
-function LandingGithubStar({ count }: { count: string | null }) {
-  const transition = useIslandTransition();
-
-  return (
-    <motion.a
-      layout
-      transition={transition}
-      className="github-star-btn"
-      href="https://github.com/oopooa/opresume"
-      target="_blank"
-      rel="noopener"
-      aria-label="Star OpResume on GitHub"
-      onClick={() => {
-        window.trackClarityEvent('github_header_clicked');
-        window.markStarPromptClicked();
-      }}
-    >
-      <svg className="github-star-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
-        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-      </svg>
-      <span>Star on GitHub</span>
-      <span className="github-star-btn__divider" aria-hidden="true" />
-      <span className="github-star-btn__count">{count ?? '—'}</span>
-    </motion.a>
-  );
-}
-
 /** CTA 按钮：layout 使语言切换时的宽度变化平滑过渡（复用静态按钮视觉类） */
 function IslandCta({
   variant,
@@ -200,38 +172,10 @@ function switchLanguage(lang: string) {
 function NavIsland() {
   const lang = useLandingLang(); // 本岛唯一语言订阅点，子组件靠 root 级联重渲染
   const groupId = useId(); // 隔离 layoutId 命名空间
-  const [starCount, setStarCount] = useState<string | null>(null);
-
-  useEffect(() => {
-    // star 数：1 小时缓存避开未授权 API 限流，失败时静默保留占位符；
-    // state 提升到岛根，数字填充引起宽度变化时邻居一并补偿
-    const cacheKey = 'opresume:github-stars';
-    const ttl = 60 * 60 * 1000;
-    const fmt = (n: number) => new Intl.NumberFormat('en-US').format(n);
-    try {
-      const cached = JSON.parse(localStorage.getItem(cacheKey) || 'null') as { t: number; n: number } | null;
-      if (cached && Date.now() - cached.t < ttl) {
-        setStarCount(fmt(cached.n));
-        return;
-      }
-    } catch { /* 缓存损坏走网络 */ }
-    let cancelled = false;
-    fetch('https://api.github.com/repos/oopooa/opresume')
-      .then((r) => (r.ok ? (r.json() as Promise<{ stargazers_count?: number } | null>) : null))
-      .then((data) => {
-        if (cancelled || !data) return;
-        const n = data.stargazers_count ?? 0;
-        setStarCount(fmt(n));
-        try { localStorage.setItem(cacheKey, JSON.stringify({ t: Date.now(), n })); } catch { /* 隐私模式下忽略 */ }
-      })
-      .catch(() => { /* 离线/限流保留占位符 */ });
-    return () => { cancelled = true; };
-  }, []);
 
   return (
     <LayoutGroup id={groupId}>
       <LandingLangSwitcher lang={lang} />
-      <LandingGithubStar count={starCount} />
       <IslandCta variant="nav" tKey="landing.nav.start" source="header" />
     </LayoutGroup>
   );

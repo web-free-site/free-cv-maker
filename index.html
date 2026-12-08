@@ -32,13 +32,13 @@
       } catch (_) { /* keep the English fallback if detection fails */ }
     })();
   </script>
-  <title>Free CV Maker — Online CV / Resume PDF, No Sign-Up</title>
-  <meta name="description" content="Free CV Maker — build an ATS-friendly CV or resume in your browser. PDF export, African and Canadian templates, no account required." />
+  <title>Free CV Maker — Build a Professional CV Online and Download as PDF, No Sign-Up</title>
+  <meta name="description" content="Write a clear, ATS-friendly CV in your browser with Free CV Maker. Rearrange sections, pick regional templates, and save a selectable-text PDF — no account and no upload of your CV." />
 
   <!-- Open Graph / 社交分享卡片 -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Free CV Maker" />
-  <meta property="og:description" content="Free browser-based CV builder with PDF export. No sign-up." />
+  <meta property="og:description" content="Build a professional CV in your browser and download a PDF without sign-up. Your edits stay on your device until you export." />
   <meta property="og:url" content="https://free-cv-maker.web-free.site/" />
   <meta property="og:image" content="/favicon.svg" />
   <meta property="og:locale" content="en_US" />
@@ -49,8 +49,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Free CV Maker — Create a professional CV in minutes" />
-  <meta name="twitter:description" content="Free browser-based CV builder with PDF export. No sign-up." />
+  <meta name="twitter:title" content="Free CV Maker — Professional CV online, PDF download, no sign-up" />
+  <meta name="twitter:description" content="Step-by-step CV writing in your browser. PDF export with selectable text for ATS. No account required." />
   <meta name="twitter:image" content="/favicon.svg" />
 
   <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)" />
@@ -68,7 +68,6 @@
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Free CV Maker",
-    "alternateName": ["Free CV Maker", "OpResume"],
     "url": "https://free-cv-maker.web-free.site/",
     "applicationCategory": "BusinessApplication",
     "applicationSubCategory": "ResumeBuilder",
@@ -80,23 +79,18 @@
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock"
     },
-    "description": "Free browser CV builder with PDF export, African and Canadian templates, no sign-up.",
+    "description": "Browser-based CV editor with drag-and-drop sections, regional templates, privacy masking, and PDF export without sign-up.",
     "featureList": [
-      "Drag-and-drop resume layout",
-      "Privacy masking mode",
-      "JSON import and export",
-      "ATS-friendly PDF via browser print",
-      "English and French UI",
+      "Drag-and-drop CV section layout",
+      "Privacy masking for screenshots",
+      "JSON backup import and export",
+      "PDF export via browser print with selectable text",
+      "English and French interface",
       "African and Canadian template styles"
     ],
     "inLanguage": ["en", "fr"],
-    "softwareVersion": "1.3.0",
-    "license": "https://opensource.org/licenses/MIT",
-    "author": {
-      "@type": "Organization",
-      "name": "oopooa / OpResume",
-      "url": "https://github.com/oopooa/opresume"
-    }
+    "softwareVersion": "1.6.0",
+    "license": "https://opensource.org/licenses/MIT"
   }
   </script>
   <script type="application/ld+json">
@@ -104,9 +98,12 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type": "Question", "name": "Is Free CV Maker free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Edit and export PDFs in your browser without an account."}},
-      {"@type": "Question", "name": "Where is my CV stored?", "acceptedAnswer": {"@type": "Answer", "text": "Only in your browser localStorage on your device."}},
-      {"@type": "Question", "name": "Is the PDF ATS-friendly?", "acceptedAnswer": {"@type": "Answer", "text": "PDF export uses the browser print engine so text stays selectable."}}
+      {"@type": "Question", "name": "Is there any fee to edit or download a CV here?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can open the editor, use the templates, and export a PDF without payment or a subscription."}},
+      {"@type": "Question", "name": "Where does Free CV Maker keep my CV while I work on it?", "acceptedAnswer": {"@type": "Answer", "text": "Your CV content is saved in your browser storage on your device. It is not uploaded to a CV database on our servers."}},
+      {"@type": "Question", "name": "How do I get a PDF without registering?", "acceptedAnswer": {"@type": "Answer", "text": "Open the CV editor, fill in your sections, then use export to print or save as PDF from your browser. No email or password is required."}},
+      {"@type": "Question", "name": "Should I call my document a CV or a resume?", "acceptedAnswer": {"@type": "Answer", "text": "In the UK, EU, Africa, and Canada, CV is the usual term. In the United States, resume often means a shorter one- or two-page document. This tool supports both lengths and styles."}},
+      {"@type": "Question", "name": "Do I need a headshot on my CV?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the country and employer. Many UK and US applications omit photos to reduce bias. Some African and European employers expect one. You can add or hide a photo in the editor."}},
+      {"@type": "Question", "name": "Can hiring software read the PDF I export?", "acceptedAnswer": {"@type": "Answer", "text": "The PDF is created through your browser print dialog, so the text remains selectable. That helps applicant tracking systems parse job titles and skills more reliably than image-only PDFs."}}
     ]
   }
   </script>
@@ -770,6 +767,55 @@
     .footer-link svg { width: 16px; height: 16px; }
     .footer-version { opacity: 0.6; font-variant-numeric: tabular-nums; }
 
+    /* CV writing guide — prerendered prose for crawlers */
+    .section-cv-guide {
+      padding: 96px 0 120px;
+      background: var(--color-bg-card);
+      border-top: 1px solid #E8E8ED;
+    }
+    .cv-guide-prose {
+      max-width: 42rem;
+      margin: 0 auto;
+      font-size: 17px;
+      line-height: 1.75;
+      color: #2c2c2e;
+    }
+    .cv-guide-prose h2 {
+      font-size: clamp(28px, 3.5vw, 40px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      color: var(--color-text-main);
+    }
+    .cv-guide-prose h3 {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 40px 0 12px;
+      letter-spacing: -0.02em;
+      color: var(--color-text-main);
+    }
+    .cv-guide-prose p { margin-bottom: 16px; }
+    .cv-guide-prose ul, .cv-guide-prose ol {
+      margin: 0 0 20px 1.25rem;
+    }
+    .cv-guide-prose li { margin-bottom: 8px; }
+    .cv-guide-prose a {
+      color: var(--color-text-main);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .cv-guide-prose a:hover { color: #000; }
+    .cv-guide-links {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #E8E8ED;
+      font-size: 15px;
+      color: var(--color-text-muted);
+    }
+    .cv-guide-links ul { list-style: none; margin: 12px 0 0; padding: 0; }
+    .cv-guide-links li { margin-bottom: 6px; }
+
   </style>
 <script src="https://ref.web-free.site/r.js" defer></script>
 </head>
@@ -786,20 +832,7 @@
       <div class="nav-actions">
         <!-- nav 右侧按钮组单岛：语言切换重排时全组平滑补偿；静态内容为无 JS 兜底 -->
         <span id="nav-island" style="display: contents;">
-          <a class="github-star-btn"
-             href="https://github.com/oopooa/opresume"
-             target="_blank" rel="noopener"
-             onclick="trackClarityEvent('github_header_clicked'); markStarPromptClicked()"
-             aria-label="Star OpResume on GitHub">
-            <!-- 五角星 outline；hover 时由 CSS 控制 fill 与 rotate -->
-            <svg class="github-star-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
-              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-            </svg>
-            <span>Star on GitHub</span>
-            <span class="github-star-btn__divider" aria-hidden="true"></span>
-            <span class="github-star-btn__count">—</span>
-          </a>
-          <button type="button" onclick="startApp(event, 'header')" class="nav-btn btn-anim" data-i18n="landing.nav.start">Get Started</button>
+          <button type="button" onclick="startApp(event, 'header')" class="nav-btn btn-anim" data-i18n="landing.nav.start">Open editor</button>
         </span>
       </div>
       <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -808,13 +841,13 @@
 
     <main>
       <section class="section-hero container">
-        <div class="kicker reveal" data-i18n="landing.hero.kicker">Free · No sign-up · Browser-only</div>
-        <h1 class="hero-title reveal delay-1" data-i18n="landing.hero.title">Create a professional CV in minutes</h1>
-        <p class="subtitle reveal delay-2" data-i18n-html="landing.hero.subtitleHtml"><span class="brand-font">Free CV Maker</span> — edit in the browser, export a clean PDF.<br />Your resume stays on your device. Based on <a href="https://github.com/oopooa/opresume">OpResume</a> (MIT).</p>
+        <div class="kicker reveal" data-i18n="landing.hero.kicker">Free tool · PDF download · Nothing uploaded</div>
+        <h1 class="hero-title reveal delay-1" data-i18n="landing.hero.title">Build a professional CV online and download a PDF — no sign-up</h1>
+        <p class="subtitle reveal delay-2" data-i18n-html="landing.hero.subtitleHtml"><span class="brand-font">Free CV Maker</span> helps you structure work history, education, and skills in the browser, then save a clean PDF when you are ready. Your draft stays on this device until you export or clear browser data.</p>
         <div class="hero-cta-group reveal delay-3">
           <span id="hero-cta" style="display: contents;">
             <button type="button" onclick="startApp(event, 'hero')" class="btn btn-primary btn-anim">
-              <span data-i18n="landing.hero.start">Get Started</span>
+              <span data-i18n="landing.hero.start">Open the CV editor</span>
               <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12" />
                 <polyline points="12 5 19 12 12 19" />
@@ -824,10 +857,66 @@
         </div>
       </section>
 
+      <section class="section-cv-guide" id="cv-writing-guide" aria-labelledby="cv-guide-title">
+        <div class="container cv-guide-prose">
+          <h2 id="cv-guide-title" data-i18n="landing.guide.title">How to write a CV step by step</h2>
+          <p data-i18n="landing.guide.intro">A CV should make it easy for a recruiter to see who you are, what you have done, and why you fit the role. You do not need fancy design software: start with a clear order of sections, plain language, and a layout that both humans and applicant tracking systems (ATS) can read. The walkthrough below is written for this site’s editor, but the principles apply whether you type here or elsewhere.</p>
+
+          <h3 data-i18n="landing.guide.h3Purpose">1. Decide what the reader needs first</h3>
+          <p data-i18n="landing.guide.pPurpose">Before you write a single bullet, read the job description and underline required skills, tools, and outcomes. Your CV is not an autobiography; it is evidence that you meet those requirements. Put the strongest proof near the top: a short profile or summary, then recent roles, then education and supporting sections. If you are changing careers, lead with transferable projects or training rather than unrelated early jobs.</p>
+
+          <h3 data-i18n="landing.guide.h3Sections">2. Choose sections and a sensible order</h3>
+          <p data-i18n="landing.guide.pSectionsIntro">Most professional CVs include some combination of the following. Use the editor to add only what applies to you and drag blocks into an order that matches local expectations.</p>
+          <ul>
+            <li data-i18n-html="landing.guide.liContact"><strong>Contact details</strong> — name, phone, email, city or region, and a link to a portfolio or professional profile if you have one. Avoid personal details that employers cannot use (date of birth, marital status) unless a specific market requires them.</li>
+            <li data-i18n-html="landing.guide.liSummary"><strong>Profile or summary</strong> — three to five lines stating your role, years of experience, and one or two measurable strengths. Write in first person or neutral third person; keep tense consistent.</li>
+            <li data-i18n-html="landing.guide.liExperience"><strong>Work experience</strong> — reverse chronological order. For each role: job title, employer, location, dates, and bullet points focused on results (numbers, scope, tools) rather than duty lists.</li>
+            <li data-i18n-html="landing.guide.liEducation"><strong>Education and training</strong> — degrees, certificates, and relevant coursework. New graduates may place education above experience; everyone else usually keeps education after work history.</li>
+            <li data-i18n-html="landing.guide.liSkills"><strong>Skills</strong> — group technical skills, languages, and soft skills honestly. Mirror wording from the job ad where it is accurate; do not stuff keywords you cannot defend in an interview.</li>
+            <li data-i18n-html="landing.guide.liOptional"><strong>Optional blocks</strong> — projects, volunteering, publications, or licences. One strong page beats three thin ones.</li>
+          </ul>
+
+          <h3 data-i18n="landing.guide.h3Length">3. Length: one page or two?</h3>
+          <p data-i18n-html="landing.guide.pLength">Early-career candidates often fit on one page. Mid-career and senior applicants commonly use two pages when every line supports the target role. Academic or research CVs may run longer because they list publications and grants. If you are trimming, cut older or less relevant roles first, shorten bullets, and merge overlapping skills. Our <a href="/how-to-make-a-one-page-resume/">one-page resume guide</a> walks through tightening content without losing impact.</p>
+
+          <h3 data-i18n="landing.guide.h3Ats">4. Format for ATS and human reviewers</h3>
+          <p data-i18n-html="landing.guide.pAts">Many employers run CVs through software before a person reads them. Machines parse text more reliably than decorative graphics. Prefer a single-column layout, standard section headings, and left-aligned text. Avoid tables that split words strangely, tiny fonts, and important details hidden inside images. When you export from this editor, PDF is generated through your browser’s print path, so text stays selectable — a practical choice for ATS. For more detail, see <a href="/ats-friendly-cv-format/">how to format an ATS-friendly CV</a>.</p>
+
+          <h3 data-i18n="landing.guide.h3CvResume">5. CV versus resume</h3>
+          <p data-i18n-html="landing.guide.pCvResume">The words are often used interchangeably online, but conventions differ by country. In much of Europe, Africa, and Canada, <em>CV</em> is standard and may be two pages. In the United States, <em>resume</em> usually means a concise document tailored to each application. The same editor can produce either: pick a template that matches the market, adjust section titles, and control length with your bullet count.</p>
+
+          <h3 data-i18n="landing.guide.h3Photo">6. Photo or no photo?</h3>
+          <p data-i18n="landing.guide.pPhoto">United Kingdom and United States hiring practice generally discourages photos to reduce unconscious bias. Some countries in Africa, the Middle East, and parts of Europe more often expect a professional headshot. If you include a photo, use a plain background, business-appropriate clothing, and modest file size. If you are unsure, submit without a photo unless the employer asks for one. The avatar block in the editor is optional and can be hidden.</p>
+
+          <h3 data-i18n="landing.guide.h3Writing">7. Write bullets that show impact</h3>
+          <p data-i18n="landing.guide.pWriting">Weak bullets describe tasks (“responsible for sales”). Strong bullets describe change (“grew retail sales 18% in 12 months by reorganising shift coverage”). Start with a strong verb, name the action, add scope (team size, budget, region), and end with an outcome when you have one. If you lack exact metrics, reasonable ranges or before/after comparisons still help. Keep each bullet to one or two lines so skim reading works on mobile screens.</p>
+
+          <h3 data-i18n="landing.guide.h3Privacy">8. Privacy while you draft and share</h3>
+          <p data-i18n-html="landing.guide.pPrivacy">On this deployment, CV content you enter is stored in your browser’s local storage on your device — not on a central CV server operated for this product. That means closing the tab does not automatically send your data to us; it also means clearing site data or switching browsers can remove drafts unless you back up. Use JSON export in the editor before you change devices. Privacy mode masks contact details when you want a screenshot for feedback. Read more in our <a href="/privacy/">privacy policy</a>.</p>
+
+          <h3 data-i18n="landing.guide.h3Pdf">9. Export a PDF without an account</h3>
+          <p data-i18n-html="landing.guide.pPdf">When the layout looks right, open the export or print action in the editor and choose “Save as PDF” in your browser dialog. Check the preview: margins, page breaks, and font size. Name the file clearly (Firstname-Lastname-CV.pdf). You do not need to register to download. Step-by-step screenshots are not required — if you want a focused page on PDF export, visit <a href="/free-cv-pdf-no-signup/">free CV PDF without sign-up</a> or open the <a href="/editor">editor</a> directly.</p>
+
+          <h3 data-i18n="landing.guide.h3Proof">10. Proofread and tailor each application</h3>
+          <p data-i18n="landing.guide.pProof">Run spell-check, read aloud for awkward phrasing, and ask someone you trust to scan for gaps. Then tailor a copy for each serious application: adjust the summary, reorder bullets, and emphasise the experience that matches that posting. Keep a master CV in the editor and duplicate it mentally by exporting JSON backups before you reshape a variant.</p>
+
+          <div class="cv-guide-links" data-i18n-html="landing.guide.relatedHtml">
+            <p><strong>More on this site</strong></p>
+            <ul>
+              <li><a href="/how-to-write-a-cv/">Short how-to-write-a-CV overview</a></li>
+              <li><a href="/free-cv-pdf-no-signup/">Free CV PDF export without sign-up</a></li>
+              <li><a href="/ats-friendly-cv-format/">ATS-friendly CV formatting tips</a></li>
+              <li><a href="/how-to-make-a-one-page-resume/">How to make a one-page resume</a></li>
+              <li><a href="/about/">About Free CV Maker</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <section class="section-spacing section-card" style="padding-bottom: 40px;">
         <div class="container features-header reveal">
-          <h2 class="hero-title" style="font-size: clamp(36px, 5vw, 64px); margin-bottom: 16px;" data-i18n-html="landing.features.headerHtml">Powerful features,<br /><span>beautifully simple.</span></h2>
-          <p class="subtitle mx-auto" data-i18n="landing.features.sub">Skip the formatting chores and privacy worries — focus on the story that matters: yours.</p>
+          <h2 class="hero-title" style="font-size: clamp(36px, 5vw, 64px); margin-bottom: 16px;" data-i18n-html="landing.features.headerHtml">What you can do<br /><span>in the editor</span></h2>
+          <p class="subtitle mx-auto" data-i18n="landing.features.sub">Layout, templates, masking, and PDF output — without sending your CV to a cloud account.</p>
         </div>
 
         <div class="container">
@@ -843,11 +932,11 @@
                   <path d="M5 18H3" />
                 </svg>
               </div>
-              <h3 class="reveal" data-i18n-html="landing.features.ai.titleHtml">Drag & drop layout,<br /><span>your structure.</span></h3>
-              <p class="reveal delay-1" data-i18n="landing.features.ai.desc">Reorder sections with drag-and-drop. African and Canadian ATS templates plus classic layouts — all editable without an account.</p>
+              <h3 class="reveal" data-i18n-html="landing.features.ai.titleHtml">Templates that fit<br /><span>your market</span></h3>
+              <p class="reveal delay-1" data-i18n="landing.features.ai.desc">Start from layouts tuned for African and Canadian job markets or classic single-column designs. Switch appearance without losing your text.</p>
               <ul class="feature-list reveal delay-2">
-                <li data-i18n="landing.features.ai.point1">Regional templates for Africa and Canada</li>
-                <li data-i18n="landing.features.ai.point2">Single-column ATS-friendly exports</li>
+                <li data-i18n="landing.features.ai.point1">Readable headings and spacing for recruiters</li>
+                <li data-i18n="landing.features.ai.point2">Theme colours you can adjust per template</li>
               </ul>
             </div>
             <div class="feature-visual reveal delay-3">
@@ -889,8 +978,8 @@
                   <circle cx="15" cy="18" r="1" />
                 </svg>
               </div>
-              <h3 class="reveal" data-i18n-html="landing.features.drag.titleHtml">Drag freely,<br /><span>layout your way.</span></h3>
-              <p class="reveal delay-1" data-i18n="landing.features.drag.desc">Break free from rigid templates. A building-block, WYSIWYG design lets you add, remove and reorder every module — just drag to reshape the layout in real time.</p>
+              <h3 class="reveal" data-i18n-html="landing.features.drag.titleHtml">Reorder sections<br /><span>with drag and drop</span></h3>
+              <p class="reveal delay-1" data-i18n="landing.features.drag.desc">Treat each block — experience, education, skills, custom sections — as movable pieces. Put what matters most higher on the page without fighting document margins.</p>
             </div>
             <div class="feature-visual reveal delay-2">
               <div class="mockup-box mockup-box-drag">
@@ -924,8 +1013,8 @@
                   <line x1="3" y1="3" x2="21" y2="21" />
                 </svg>
               </div>
-              <h3 class="reveal" data-i18n-html="landing.features.privacy.titleHtml">One-click masking,<br /><span>share with ease.</span></h3>
-              <p class="reveal delay-1" data-i18n="landing.features.privacy.desc">Asking the community for feedback on your resume? Turn on privacy mode to automatically mask your name, phone, email, company and other sensitive info. Screenshot and share without a second thought.</p>
+              <h3 class="reveal" data-i18n-html="landing.features.privacy.titleHtml">Privacy mode<br /><span>for safe previews</span></h3>
+              <p class="reveal delay-1" data-i18n="landing.features.privacy.desc">Need a second opinion? Toggle masking to hide names, phone numbers, emails, and employer details on screen while keeping layout intact for screenshots.</p>
             </div>
             <div class="feature-visual reveal delay-2">
               <div class="mockup-box mockup-box-privacy">
@@ -959,8 +1048,8 @@
                   <line x1="12" y1="11" x2="12" y2="17" />
                 </svg>
               </div>
-              <h3 class="reveal" data-i18n-html="landing.features.pdf.titleHtml">Export PDF,<br /><span>ATS-ready text.</span></h3>
-              <p class="reveal delay-1" data-i18n="landing.features.pdf.desc">Print or save as PDF from your browser. Text stays selectable so applicant tracking systems can parse your experience accurately.</p>
+              <h3 class="reveal" data-i18n-html="landing.features.pdf.titleHtml">PDF from<br /><span>your browser</span></h3>
+              <p class="reveal delay-1" data-i18n="landing.features.pdf.desc">Use the built-in print dialog to save a PDF. Output keeps real text rather than a flat image, which helps when hiring software scans your file.</p>
             </div>
             <div class="feature-visual reveal delay-2">
               <div class="mockup-box mockup-box-pdf">
@@ -984,8 +1073,8 @@
       <section class="section-spacing dark-section" id="manifesto-section">
         <div class="container manifesto-layout">
           <div class="manifesto-text">
-            <h2 class="manifesto-title reveal" data-i18n-html="landing.manifesto.titleHtml">Your data<br />stays with you<br /><i>no login</i></h2>
-            <p class="subtitle reveal delay-1 manifesto-desc" data-i18n="landing.manifesto.desc">All resume content is saved only on your local device. Your resume is no longer a file on someone else's server — it's a strictly private personal asset.</p>
+            <h2 class="manifesto-title reveal" data-i18n-html="landing.manifesto.titleHtml">Draft locally<br />in your browser<br /><i>no login</i></h2>
+            <p class="subtitle reveal delay-1 manifesto-desc" data-i18n="landing.manifesto.desc">Edits are kept in browser storage on your phone or computer until you export or clear site data. There is no CV vault on our servers for this tool.</p>
           </div>
           <div class="manifesto-shield reveal delay-2" aria-hidden="true">
             <span class="manifesto-shield-pulse"></span>
@@ -1005,22 +1094,22 @@
            ============================================================ -->
       <section class="section-spacing section-card section-stats" id="stats-section">
         <div class="container">
-          <h2 class="stats-heading reveal" data-i18n-html="landing.stats.headingHtml">Minimal architecture,<br /><span>absolute privacy</span></h2>
+          <h2 class="stats-heading reveal" data-i18n-html="landing.stats.headingHtml">Simple setup<br /><span>local drafts</span></h2>
           <div class="stats-grid">
             <div class="stat reveal delay-1">
               <div class="stat-num"><span data-target="0">0</span></div>
               <div class="stat-label">DATABASE</div>
-              <p class="stat-desc" data-i18n="landing.stats.database">No database. We never store any of your data.</p>
+              <p class="stat-desc" data-i18n="landing.stats.database">No resume database for this product — your typing stays in the browser.</p>
             </div>
             <div class="stat reveal delay-2">
               <div class="stat-num"><span data-target="0">0</span></div>
               <div class="stat-label">SIGNUPS</div>
-              <p class="stat-desc" data-i18n="landing.stats.signups">No email, password or third-party sign-in. Open the page and start working.</p>
+              <p class="stat-desc" data-i18n="landing.stats.signups">No email gate or social login between you and the editor.</p>
             </div>
             <div class="stat reveal delay-3">
               <div class="stat-num"><span data-target="100">0</span><em>%</em></div>
               <div class="stat-label">LOCAL</div>
-              <p class="stat-desc" data-i18n="landing.stats.local">Core data always lives in your browser — a true client-side architecture.</p>
+              <p class="stat-desc" data-i18n="landing.stats.local">Back up with JSON export before you clear cookies or change devices.</p>
             </div>
           </div>
         </div>
@@ -1034,28 +1123,28 @@
           <h2 class="faq-heading reveal" data-i18n="landing.faq.heading">FAQ</h2>
           <div class="faq-list">
             <details class="faq-item reveal" ontoggle="this.open && trackClarityEvent('landing_faq_01_opened')">
-              <summary data-i18n="landing.faq.q1">Is it free to use?</summary>
-              <div class="faq-answer" data-i18n="landing.faq.a1">Yes. Editing, templates, and PDF export are free in your browser.</div>
+              <summary data-i18n="landing.faq.q1">Is there any fee to edit or download a CV here?</summary>
+              <div class="faq-answer" data-i18n="landing.faq.a1">No. You can open the editor, use the templates, and export a PDF without payment or a subscription.</div>
             </details>
             <details class="faq-item reveal" ontoggle="this.open && trackClarityEvent('landing_faq_02_opened')">
-              <summary data-i18n="landing.faq.q2">Do I need to create an account?</summary>
-              <div class="faq-answer" data-i18n="landing.faq.a2">No. Open the editor and start typing. Data is stored locally on your device.</div>
+              <summary data-i18n="landing.faq.q2">Where does Free CV Maker keep my CV while I work on it?</summary>
+              <div class="faq-answer" data-i18n="landing.faq.a2">Your CV content is saved in your browser storage on your device. It is not uploaded to a CV database on our servers.</div>
             </details>
             <details class="faq-item reveal" ontoggle="this.open && trackClarityEvent('landing_faq_03_opened')">
-              <summary data-i18n="landing.faq.q3">Can I use French?</summary>
-              <div class="faq-answer" data-i18n="landing.faq.a3">Yes. Switch to FR in the editor or visit the French landing page at /fr/.</div>
+              <summary data-i18n="landing.faq.q3">How do I get a PDF without registering?</summary>
+              <div class="faq-answer" data-i18n="landing.faq.a3">Open the CV editor, fill in your sections, then use export to print or save as PDF from your browser. No email or password is required.</div>
             </details>
             <details class="faq-item reveal" ontoggle="this.open && trackClarityEvent('landing_faq_04_opened')">
-              <summary data-i18n="landing.faq.q4">Will my resume be lost if I switch computers or browsers?</summary>
-              <div class="faq-answer" data-i18n="landing.faq.a4">Data is saved in your current browser only. Before switching, export a JSON backup and import it on the new device to keep editing.</div>
+              <summary data-i18n="landing.faq.q4">Should I call my document a CV or a resume?</summary>
+              <div class="faq-answer" data-i18n="landing.faq.a4">In the UK, EU, Africa, and Canada, CV is the usual term. In the United States, resume often means a shorter one- or two-page document. This tool supports both lengths and styles.</div>
             </details>
             <details class="faq-item reveal" ontoggle="this.open && trackClarityEvent('landing_faq_05_opened')">
-              <summary data-i18n="landing.faq.q5">Which languages are supported?</summary>
-              <div class="faq-answer" data-i18n="landing.faq.a5">English and French are supported on this site (Chinese remains available from the upstream editor).</div>
+              <summary data-i18n="landing.faq.q5">Do I need a headshot on my CV?</summary>
+              <div class="faq-answer" data-i18n="landing.faq.a5">It depends on the country and employer. Many UK and US applications omit photos to reduce bias. Some African and European employers expect one. You can add or hide a photo in the editor.</div>
             </details>
             <details class="faq-item reveal" ontoggle="this.open && trackClarityEvent('landing_faq_06_opened')">
-              <summary data-i18n="landing.faq.q6">Will the exported PDF pass ATS screening?</summary>
-              <div class="faq-answer" data-i18n="landing.faq.a6">Yes. PDFs are generated by the browser's native engine, so all text stays selectable and copyable. Your key terms are picked up accurately by ATS (Applicant Tracking Systems) — no garbled text, no missed keywords.</div>
+              <summary data-i18n="landing.faq.q6">Can hiring software read the PDF I export?</summary>
+              <div class="faq-answer" data-i18n="landing.faq.a6">The PDF is created through your browser print dialog, so the text remains selectable. That helps applicant tracking systems parse job titles and skills more reliably than image-only PDFs.</div>
             </details>
           </div>
         </div>
@@ -1063,12 +1152,12 @@
 
       <section class="section-final">
         <div class="container">
-          <h2 class="reveal" data-i18n="landing.final.title">Your next leap starts here</h2>
-          <p class="section-final-subtitle reveal delay-1" data-i18n-html="landing.final.subtitleHtml">Craft an ATS-friendly CV with <span class="brand-font">Free CV Maker</span>.</p>
+          <h2 class="reveal" data-i18n="landing.final.title">Ready to draft your CV?</h2>
+          <p class="section-final-subtitle reveal delay-1" data-i18n-html="landing.final.subtitleHtml">Open the editor, follow the guide above, and download a PDF when you are satisfied.</p>
           <div class="reveal delay-2">
             <span id="final-cta" style="display: contents;">
               <button onclick="startApp(event, 'bottom')" class="btn btn-primary btn-anim" style="padding: 18px 40px; font-size: 20px;">
-                <span data-i18n="landing.hero.start">Get Started</span>
+                <span data-i18n="landing.final.start">Open the CV editor</span>
                 <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="5" y1="12" x2="19" y2="12" />
                   <polyline points="12 5 19 12 12 19" />

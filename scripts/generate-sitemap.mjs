@@ -6,7 +6,7 @@ const paths = [
   "/ats-friendly-cv-format/",
   "/how-to-make-a-one-page-resume/",
   '/',
-  '/editor/',
+  '/editor',
   '/fr/',
   '/free-cv-pdf-no-signup/',
   '/how-to-write-a-cv/',

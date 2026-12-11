@@ -95,6 +95,18 @@ function jsonLdScriptBlocks({ description, faq, includeArticleSchema, title, lan
   return blocks.join('\n  ')
 }
 
+function hreflangLinkTags(relPath, url) {
+  const enHome = `${HOST}/`
+  const frHome = `${HOST}/fr/`
+  if (relPath === '/' || relPath === '/fr/') {
+    return `<link rel="alternate" hreflang="en" href="${enHome}" />
+  <link rel="alternate" hreflang="fr" href="${frHome}" />
+  <link rel="alternate" hreflang="x-default" href="${enHome}" />`
+  }
+  return `<link rel="alternate" hreflang="en" href="${url}" />
+  <link rel="alternate" hreflang="x-default" href="${url}" />`
+}
+
 function buildLegalPage({
   relPath,
   lang,
@@ -116,9 +128,7 @@ function buildLegalPage({
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}" />
   <link rel="canonical" href="${url}" />
-  <link rel="alternate" hreflang="en" href="${HOST}/" />
-  <link rel="alternate" hreflang="fr" href="${HOST}/fr/" />
-  <link rel="alternate" hreflang="x-default" href="${HOST}/" />
+  ${hreflangLinkTags(relPath, url)}
   <meta property="og:type" content="website" />
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />

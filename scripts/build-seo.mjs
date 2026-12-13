@@ -281,6 +281,7 @@ const staticPages = [
     <li><a href="/how-to-write-a-cv/">How to write a CV — section-by-section guide</a></li>
     <li><a href="/ats-friendly-cv-format/">ATS-friendly CV formatting</a></li>
     <li><a href="/how-to-make-a-one-page-resume/">How to make a one-page resume</a></li>
+    <li><a href="/cv-with-no-experience/">CV with no experience (student template)</a></li>
     <li><a href="/">Free CV Maker home</a></li>
     <li><a href="/editor">Open the editor</a></li>
   </ul>
@@ -370,6 +371,7 @@ const staticPages = [
     <li><a href="/free-cv-pdf-no-signup/">Free CV PDF download without sign-up</a></li>
     <li><a href="/ats-friendly-cv-format/">ATS-friendly CV formatting</a></li>
     <li><a href="/how-to-make-a-one-page-resume/">How to make a one-page resume</a></li>
+    <li><a href="/cv-with-no-experience/">CV with no experience (student template)</a></li>
     <li><a href="/">Free CV Maker home</a></li>
     <li><a href="/editor">Open the editor</a></li>
   </ul>

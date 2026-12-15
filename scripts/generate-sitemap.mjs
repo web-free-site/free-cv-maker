@@ -11,6 +11,7 @@ const paths = [
   '/free-cv-pdf-no-signup/',
   '/how-to-write-a-cv/',
   '/cv-with-no-experience/',
+  '/cv-for-ngo-jobs/',
   '/privacy/',
   '/terms/',
   '/about/',

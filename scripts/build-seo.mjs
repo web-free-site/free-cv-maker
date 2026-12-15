@@ -372,6 +372,7 @@ const staticPages = [
     <li><a href="/ats-friendly-cv-format/">ATS-friendly CV formatting</a></li>
     <li><a href="/how-to-make-a-one-page-resume/">How to make a one-page resume</a></li>
     <li><a href="/cv-with-no-experience/">CV with no experience (student template)</a></li>
+    <li><a href="/cv-for-ngo-jobs/">CV for NGO jobs (template and examples)</a></li>
     <li><a href="/">Free CV Maker home</a></li>
     <li><a href="/editor">Open the editor</a></li>
   </ul>

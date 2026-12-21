@@ -347,106 +347,106 @@
       }
     },
     "meta": {
-      "title": "Free CV Maker — Build a Professional CV Online and Download as PDF, No Sign-Up",
-      "description": "Write a clear, ATS-friendly CV in your browser with Free CV Maker. Rearrange sections, pick regional templates, and save a selectable-text PDF — no account and no upload of your CV."
+      "title": "Free CV Maker — Local ATS Resume Builder with Instant PDF Export",
+      "description": "Draft a job-ready CV entirely in your browser on your own device. Plain layouts applicant tracking systems can parse, drag-and-drop sections, and instant searchable PDF — no account, no paywall, no upload."
     },
     "nav": {
       "brand": "Free CV Maker",
       "start": "Open editor"
     },
     "hero": {
-      "kicker": "Free tool · PDF download · Nothing uploaded",
-      "title": "Build a professional CV online and download a PDF — no sign-up",
-      "subtitleHtml": "<span class=\"brand-font\">Free CV Maker</span> helps you structure work history, education, and skills in the browser, then save a clean PDF when you are ready. Your draft stays on this device until you export or clear browser data.",
-      "start": "Open the CV editor"
+      "kicker": "100% in-browser · ATS-ready layout · PDF in seconds",
+      "title": "Build an ATS-friendly CV locally in your browser — no account required",
+      "subtitleHtml": "<span class=\"brand-font\">Free CV Maker</span> runs on your phone or laptop: add roles, education, and skills with headings recruiters and hiring software expect, then print a searchable PDF through your browser. Edits stay in your device storage until you export or clear site data — we do not host a copy of your CV while you work.",
+      "start": "Start the free editor"
     },
     "guide": {
-      "title": "How to write a CV step by step",
-      "intro": "A CV should make it easy for a recruiter to see who you are, what you have done, and why you fit the role. You do not need fancy design software: start with a clear order of sections, plain language, and a layout that both humans and applicant tracking systems (ATS) can read. The walkthrough below is written for this site’s editor, but the principles apply whether you type here or elsewhere.",
-      "h3Purpose": "1. Decide what the reader needs first",
-      "pPurpose": "Before you write a single bullet, read the job description and underline required skills, tools, and outcomes. Your CV is not an autobiography; it is evidence that you meet those requirements. Put the strongest proof near the top: a short profile or summary, then recent roles, then education and supporting sections. If you are changing careers, lead with transferable projects or training rather than unrelated early jobs.",
-      "h3Sections": "2. Choose sections and a sensible order",
-      "pSectionsIntro": "Most professional CVs include some combination of the following. Use the editor to add only what applies to you and drag blocks into an order that matches local expectations.",
-      "liContact": "<strong>Contact details</strong> — name, phone, email, city or region, and a link to a portfolio or professional profile if you have one. Avoid personal details that employers cannot use (date of birth, marital status) unless a specific market requires them.",
-      "liSummary": "<strong>Profile or summary</strong> — three to five lines stating your role, years of experience, and one or two measurable strengths. Write in first person or neutral third person; keep tense consistent.",
-      "liExperience": "<strong>Work experience</strong> — reverse chronological order. For each role: job title, employer, location, dates, and bullet points focused on results (numbers, scope, tools) rather than duty lists.",
-      "liEducation": "<strong>Education and training</strong> — degrees, certificates, and relevant coursework. New graduates may place education above experience; everyone else usually keeps education after work history.",
-      "liSkills": "<strong>Skills</strong> — group technical skills, languages, and soft skills honestly. Mirror wording from the job ad where it is accurate; do not stuff keywords you cannot defend in an interview.",
-      "liOptional": "<strong>Optional blocks</strong> — projects, volunteering, publications, or licences. One strong page beats three thin ones.",
-      "h3Length": "3. Length: one page or two?",
-      "pLength": "Early-career candidates often fit on one page. Mid-career and senior applicants commonly use two pages when every line supports the target role. Academic or research CVs may run longer because they list publications and grants. If you are trimming, cut older or less relevant roles first, shorten bullets, and merge overlapping skills. Our <a href=\"/how-to-make-a-one-page-resume/\">one-page resume guide</a> walks through tightening content without losing impact.",
-      "h3Ats": "4. Format for ATS and human reviewers",
-      "pAts": "Many employers run CVs through software before a person reads them. Machines parse text more reliably than decorative graphics. Prefer a single-column layout, standard section headings, and left-aligned text. Avoid tables that split words strangely, tiny fonts, and important details hidden inside images. When you export from this editor, PDF is generated through your browser’s print path, so text stays selectable — a practical choice for ATS. For more detail, see <a href=\"/ats-friendly-cv-format/\">how to format an ATS-friendly CV</a>.",
-      "h3CvResume": "5. CV versus resume",
-      "pCvResume": "The words are often used interchangeably online, but conventions differ by country. In much of Europe, Africa, and Canada, <em>CV</em> is standard and may be two pages. In the United States, <em>resume</em> usually means a concise document tailored to each application. The same editor can produce either: pick a template that matches the market, adjust section titles, and control length with your bullet count.",
-      "h3Photo": "6. Photo or no photo?",
-      "pPhoto": "United Kingdom and United States hiring practice generally discourages photos to reduce unconscious bias. Some countries in Africa, the Middle East, and parts of Europe more often expect a professional headshot. If you include a photo, use a plain background, business-appropriate clothing, and modest file size. If you are unsure, submit without a photo unless the employer asks for one. The avatar block in the editor is optional and can be hidden.",
-      "h3Writing": "7. Write bullets that show impact",
-      "pWriting": "Weak bullets describe tasks (“responsible for sales”). Strong bullets describe change (“grew retail sales 18% in 12 months by reorganising shift coverage”). Start with a strong verb, name the action, add scope (team size, budget, region), and end with an outcome when you have one. If you lack exact metrics, reasonable ranges or before/after comparisons still help. Keep each bullet to one or two lines so skim reading works on mobile screens.",
-      "h3Privacy": "8. Privacy while you draft and share",
-      "pPrivacy": "On this deployment, CV content you enter is stored in your browser’s local storage on your device — not on a central CV server operated for this product. That means closing the tab does not automatically send your data to us; it also means clearing site data or switching browsers can remove drafts unless you back up. Use JSON export in the editor before you change devices. Privacy mode masks contact details when you want a screenshot for feedback. Read more in our <a href=\"/privacy/\">privacy policy</a>.",
-      "h3Pdf": "9. Export a PDF without an account",
-      "pPdf": "When the layout looks right, open the export or print action in the editor and choose “Save as PDF” in your browser dialog. Check the preview: margins, page breaks, and font size. Name the file clearly (Firstname-Lastname-CV.pdf). You do not need to register to download. For a focused page on PDF export, visit <a href=\"/free-cv-pdf-no-signup/\">free CV PDF without sign-up</a> or open the <a href=\"/editor\">editor</a> directly.",
-      "h3Proof": "10. Proofread and tailor each application",
-      "pProof": "Run spell-check, read aloud for awkward phrasing, and ask someone you trust to scan for gaps. Then tailor a copy for each serious application: adjust the summary, reorder bullets, and emphasise the experience that matches that posting. Keep a master CV in the editor and duplicate it mentally by exporting JSON backups before you reshape a variant.",
+      "title": "A practical guide to a CV that survives the first screen",
+      "intro": "Hiring teams skim fast. Your goal is a document where job title, dates, and skills jump out in plain text — for a person glancing on a phone and for software that ranks applications. You do not need desktop publishing tools: pick sensible sections, write tight bullets, and keep the layout boring-on-purpose. The steps below map directly onto this editor; they work elsewhere too if you follow the same structure.",
+      "h3Purpose": "1. Start from the posting, not your life story",
+      "pPurpose": "Print or save the job ad and highlight must-have skills, tools, and outcomes. Your CV is proof against that list, not a chronological diary. Lead with what matters for this role: a short summary, then recent jobs with matching bullets, then education and extras. If you are pivoting careers, move relevant projects or training above older unrelated jobs.",
+      "h3Sections": "2. Pick sections and line them up logically",
+      "pSectionsIntro": "Include only blocks you can defend in an interview. In the editor, add modules you need and drag them into an order that matches your market — contact first, evidence second.",
+      "liContact": "<strong>Contact</strong> — name, phone, email, city or region, plus a portfolio or professional profile link when you have one. Skip birth date, marital status, or ID numbers unless a local norm explicitly requires them.",
+      "liSummary": "<strong>Summary</strong> — three to five lines: target role, years of relevant experience, and one or two proof points (scale, tools, results). Match tense and voice throughout.",
+      "liExperience": "<strong>Experience</strong> — newest role first. Each entry: title, employer, location, dates, then bullets about outcomes (metrics, budgets, tools) instead of duty laundry lists.",
+      "liEducation": "<strong>Education &amp; training</strong> — degrees, certificates, bootcamps. Students and recent grads can place this above jobs; everyone else usually keeps it after experience.",
+      "liSkills": "<strong>Skills</strong> — languages, software, methods. Copy phrases from the ad only where truthful; never hide keywords in white text or footers.",
+      "liOptional": "<strong>Supporting sections</strong> — projects, volunteering, licences, publications. A dense single page often beats three padded pages.",
+      "h3Length": "3. One page or two?",
+      "pLength": "First roles and students usually aim for one page. Experienced hires can justify two when every line supports the target job. Academic CVs may grow with publications. When cutting, drop older roles, merge similar bullets, and shorten the summary. See our <a href=\"/how-to-make-a-one-page-resume/\">one-page resume guide</a> for a trimming checklist.",
+      "h3Ats": "4. Keep the file machine-readable",
+      "pAts": "Applicant tracking systems fail on scans, icons that replace words, and text trapped in columns. Favour one main column, familiar headings (Experience, Education, Skills), and dates written as plain text. Export here uses your browser’s print-to-PDF path, so characters stay selectable — better than a flat screenshot. Deep dive: <a href=\"/ats-friendly-cv-format/\">ATS-friendly CV formatting</a>.",
+      "h3CvResume": "5. CV vs resume",
+      "pCvResume": "Online job boards mix the terms, but customs vary. UK, EU, African, and Canadian employers usually say <em>CV</em> and may accept two pages. US employers often expect a shorter <em>resume</em> per application. Use the same tool for both: pick a simple template, rename sections if needed, and control length with bullet count.",
+      "h3Photo": "6. Headshot or not?",
+      "pPhoto": "US and UK postings frequently discourage photos to limit bias. Several African, Middle Eastern, and European markets still expect a professional picture. If you add one, use neutral background and business dress. When unsure, apply without a photo unless the employer requests it. The avatar field in the editor is optional and can be hidden.",
+      "h3Writing": "7. Bullets that show change, not titles",
+      "pWriting": "Replace “responsible for inventory” with “cut stockouts 22% by rebuilding reorder rules in Excel”. Open with a verb, state what you did, add scope (team, budget, geography), and close with a result. No exact number? Use a defensible range or before/after. Cap each bullet at two lines for mobile skimmers.",
+      "h3Privacy": "8. Drafting without leaking your data",
+      "pPrivacy": "What you type is saved in <strong>local storage on your device</strong> for this site — not in a company-operated CV vault. Closing the tab does not upload your draft; clearing cookies or switching browsers can erase it. Export a JSON backup before you change machines. Privacy mode blurs contact lines when you need a safe screenshot. Details: <a href=\"/privacy/\">privacy policy</a>.",
+      "h3Pdf": "9. PDF export with no login step",
+      "pPdf": "When the preview looks right, open export/print in the editor and choose <strong>Save as PDF</strong> in the system dialog. Check margins and page breaks; name the file <code>Firstname-Lastname-CV.pdf</code>. No email gate blocks download. More notes: <a href=\"/free-cv-pdf-no-signup/\">free CV PDF without sign-up</a> or jump to the <a href=\"/editor\">editor</a>.",
+      "h3Proof": "10. Final pass before you send",
+      "pProof": "Spell-check, read aloud once, and let a peer scan for gaps. For each application, duplicate mentally: tweak the summary, reorder bullets, and foreground the experience that mirrors the posting. Keep a master version in the editor and snapshot JSON exports before you reshape a variant.",
       "relatedHtml": "<p><strong>More on this site</strong></p><ul><li><a href=\"/how-to-write-a-cv/\">Short how-to-write-a-CV overview</a></li><li><a href=\"/free-cv-pdf-no-signup/\">Free CV PDF export without sign-up</a></li><li><a href=\"/ats-friendly-cv-format/\">ATS-friendly CV formatting tips</a></li><li><a href=\"/how-to-make-a-one-page-resume/\">How to make a one-page resume</a></li><li><a href=\"/cv-with-no-experience/\">CV with no experience (student template)</a></li><li><a href=\"/cv-for-ngo-jobs/\">CV for NGO jobs (template and examples)</a></li><li><a href=\"/about/\">About Free CV Maker</a></li></ul>"
     },
     "features": {
-      "headerHtml": "What you can do<br /><span>in the editor</span>",
-      "sub": "Layout, templates, masking, and PDF output — without sending your CV to a cloud account.",
+      "headerHtml": "Tools inside the editor<br /><span>for scannable CVs</span>",
+      "sub": "ATS-minded layouts, drag-and-drop structure, preview masking, and print-to-PDF — all without creating a cloud account or uploading your file.",
       "ai": {
-        "titleHtml": "Templates that fit<br /><span>your market</span>",
-        "desc": "Start from layouts tuned for African and Canadian job markets or classic single-column designs. Switch appearance without losing your text.",
-        "point1": "Readable headings and spacing for recruiters",
-        "point2": "Theme colours you can adjust per template",
+        "titleHtml": "Layouts recruiters<br /><span>and parsers can read</span>",
+        "desc": "Choose restrained single-column templates with standard section titles and calm spacing. Adjust colours or margins anytime without rewriting your bullets.",
+        "point1": "Headings and line height tuned for skim reading",
+        "point2": "Regional styles when you need them — Africa, Canada, classic EU/US",
         "gifAlt": "Demo of drag-and-drop resume modules"
       },
       "drag": {
-        "titleHtml": "Reorder sections<br /><span>with drag and drop</span>",
-        "desc": "Treat each block — experience, education, skills, custom sections — as movable pieces. Put what matters most higher on the page without fighting document margins.",
+        "titleHtml": "Drag blocks<br /><span>into the order you need</span>",
+        "desc": "Experience, education, skills, and custom modules behave like cards. Pull your strongest proof higher on the page instead of fighting word-processor columns.",
         "gifAlt": "Demo of drag-and-drop module reordering"
       },
       "privacy": {
-        "titleHtml": "Privacy mode<br /><span>for safe previews</span>",
-        "desc": "Need a second opinion? Toggle masking to hide names, phone numbers, emails, and employer details on screen while keeping layout intact for screenshots.",
+        "titleHtml": "Preview masking<br /><span>before you share screenshots</span>",
+        "desc": "Flip privacy mode to redact names, numbers, and employer lines on screen while the layout stays intact — handy for mentor reviews or portfolio posts.",
         "gifAlt": "Demo of the one-click privacy masking mode"
       },
       "pdf": {
-        "titleHtml": "PDF from<br /><span>your browser</span>",
-        "desc": "Use the built-in print dialog to save a PDF. Output keeps real text rather than a flat image, which helps when hiring software scans your file.",
+        "titleHtml": "Instant PDF<br /><span>from your browser print dialog</span>",
+        "desc": "Export through print → Save as PDF. Text stays selectable so applicant tracking systems can read titles, dates, and skills instead of treating the file like a scan.",
         "gifAlt": "Demo of PDF export from the resume editor"
       }
     },
     "manifesto": {
-      "titleHtml": "Draft locally<br />in your browser<br /><i>no login</i>",
-      "desc": "Edits are kept in browser storage on your phone or computer until you export or clear site data. There is no CV vault on our servers for this tool."
+      "titleHtml": "Your draft lives<br />on your device<br /><i>until you choose to export</i>",
+      "desc": "Typing, spacing tweaks, and template swaps stay in browser storage on your phone or laptop. We do not operate a hosted CV locker for this editor — export PDF or JSON when you want a copy you control."
     },
     "stats": {
-      "headingHtml": "Simple setup<br /><span>local drafts</span>",
-      "database": "No resume database for this product — your typing stays in the browser.",
-      "signups": "No email gate or social login between you and the editor.",
-      "local": "Back up with JSON export before you clear cookies or change devices."
+      "headingHtml": "No signup funnel<br /><span>no upload gate</span>",
+      "database": "No central resume database — keystrokes remain in your browser session.",
+      "signups": "Zero accounts required between the homepage and the PDF download.",
+      "local": "JSON export backs up your master CV before you clear cookies or switch devices."
     },
     "faq": {
-      "heading": "FAQ",
-      "q1": "Is there any fee to edit or download a CV here?",
-      "a1": "No. You can open the editor, use the templates, and export a PDF without payment or a subscription.",
-      "q2": "Where does Free CV Maker keep my CV while I work on it?",
-      "a2": "Your CV content is saved in your browser storage on your device. It is not uploaded to a CV database on our servers.",
+      "heading": "Questions people ask before they export",
+      "q1": "Is editing or PDF download behind a paywall?",
+      "a1": "No. Open the editor, use every template, and print a PDF without paying, subscribing, or creating an account.",
+      "q2": "Where is my CV stored while I work?",
+      "a2": "In your browser’s local storage on your device. It is not uploaded to a resume database on our servers while you type.",
       "q3": "How do I get a PDF without registering?",
-      "a3": "Open the CV editor, fill in your sections, then use export to print or save as PDF from your browser. No email or password is required.",
-      "q4": "Should I call my document a CV or a resume?",
-      "a4": "In the UK, EU, Africa, and Canada, CV is the usual term. In the United States, resume often means a shorter one- or two-page document. This tool supports both lengths and styles.",
-      "q5": "Do I need a headshot on my CV?",
-      "a5": "It depends on the country and employer. Many UK and US applications omit photos to reduce bias. Some African and European employers expect one. You can add or hide a photo in the editor.",
-      "q6": "Can hiring software read the PDF I export?",
-      "a6": "The PDF is created through your browser print dialog, so the text remains selectable. That helps applicant tracking systems parse job titles and skills more reliably than image-only PDFs."
+      "a3": "Fill your sections, open export/print in the editor, and choose Save as PDF in the browser dialog. No email or password step.",
+      "q4": "Should I label the file CV or resume?",
+      "a4": "UK, EU, African, and Canadian employers usually say CV (often two pages). US employers often expect a shorter resume per job. This builder supports both names and lengths.",
+      "q5": "Do I need a photo on the document?",
+      "a5": "Depends on the market. Many US/UK applications omit photos; some African and European employers want one. The photo block is optional and can be hidden.",
+      "q6": "Will ATS software read my PDF?",
+      "a6": "Yes when the PDF contains real text. Our export uses your browser print path, so characters stay selectable — far easier for parsers than image-only files."
     },
     "final": {
-      "title": "Ready to draft your CV?",
-      "subtitleHtml": "Open the editor, follow the guide above, and download a PDF when you are satisfied.",
-      "start": "Open the CV editor"
+      "title": "Ready to write your next CV?",
+      "subtitleHtml": "Open the free editor, use the guide above as a checklist, and save a PDF the moment the layout feels right.",
+      "start": "Start the free editor"
     },
-    "footerHtml": "© 2026 <span class=\"brand-font\">Free CV Maker</span> · <a href=\"/about\">About</a> · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a> · <a href=\"/contact\">Contact</a> · <a href=\"/fr/\">Français</a> · Powered by <a href=\"https://github.com/oopooa/opresume\">OpResume</a> (MIT)"
+    "footerHtml": "© 2026 <span class=\"brand-font\">Free CV Maker</span> · <a href=\"/about\">About</a> · <a href=\"/privacy\">Privacy</a> · <a href=\"/terms\">Terms</a> · <a href=\"/contact\">Contact</a> · <a href=\"/fr/\">Français</a> · <a href=\"https://web-free.site/?ref=cv-maker\">web-free.site</a>"
   }
 }
